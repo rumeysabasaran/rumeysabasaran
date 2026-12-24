@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Rumeysa Başaran, software developer working on AI and automation.">
+  <img src="assets/header-light.svg" width="100%" alt="I turn AI models and messy data into working products. A ring of letters cycles through the technologies I use.">
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/rumeysabasaran/) · [Email](mailto:rrumeysabasaran@gmail.com) · Bursa, Türkiye
