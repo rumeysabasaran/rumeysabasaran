@@ -1,8 +1,12 @@
 name: Update activity card
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "7,22,37,52 * * * *"
+  push:
+    branches: [main]
   workflow_dispatch:
+concurrency:
+  group: activity-card
 permissions:
   contents: write
 jobs:
